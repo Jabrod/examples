@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Agent - Jabrod</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "jabrod": "https://esm.sh/jabrod@latest"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="logo">🔬 Research Agent</div>
+
+            <!-- Setup -->
+            <div class="section">
+                <label>API Key</label>
+                <input type="password" id="api-key" placeholder="jb_...">
+                <button id="init-btn" class="btn-primary">Connect</button>
+            </div>
+
+            <!-- Papers -->
+            <div class="section">
+                <label>Research Papers</label>
+                <div id="papers-list" class="papers-list">
+                    <div class="paper-item sample" data-id="paper1">
+                        📄 AI in Healthcare (sample)
+                    </div>
+                    <div class="paper-item sample" data-id="paper2">
+                        📄 ML for Diagnosis (sample)
+                    </div>
+                    <div class="paper-item sample" data-id="paper3">
+                        📄 Ethics in AI Medicine (sample)
+                    </div>
+                </div>
+                <button id="load-samples" class="btn-secondary">Load Sample Papers</button>
+            </div>
+
+            <div id="status" class="status"></div>
+        </aside>
+
+        <main class="main">
+            <div class="chat-container">
+                <div id="messages" class="messages">
+                    <div class="message system">
+                        <p>👋 Upload research papers and ask questions to get synthesized insights with citations.</p>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <input type="text" id="query" placeholder="Compare methodologies across all papers..." disabled>
+                    <button id="ask-btn" disabled>Ask</button>
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <span>Try:</span>
+                <button class="suggestion" data-q="Summarize the key findings from each paper">Key findings</button>
+                <button class="suggestion" data-q="What are the common themes across these papers?">Common
+                    themes</button>
+                <button class="suggestion" data-q="Compare the methodologies used">Compare methods</button>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="research-agent.js"></script>
+</body>
+
+</html>

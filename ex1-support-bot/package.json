@@ -1,0 +1,12 @@
+{
+    "name": "ex1-support-bot",
+    "version": "1.0.0",
+    "description": "AI Support Chatbot powered by Jabrod",
+    "type": "module",
+    "scripts": {
+        "start": "npx serve ."
+    },
+    "dependencies": {
+        "jabrod": "latest"
+    }
+}

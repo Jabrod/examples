@@ -1,0 +1,9 @@
+{
+    "name": "ex3-research-agent",
+    "version": "1.0.0",
+    "description": "Research Agent - Multi-doc synthesis with citations",
+    "type": "module",
+    "dependencies": {
+        "jabrod": "latest"
+    }
+}

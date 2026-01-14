@@ -1,0 +1,8 @@
+{
+    "name": "ex10-study-companion",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "jabrod": "latest"
+    }
+}

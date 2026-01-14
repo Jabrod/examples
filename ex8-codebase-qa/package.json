@@ -1,0 +1,8 @@
+{
+    "name": "ex8-codebase-qa",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "jabrod": "latest"
+    }
+}

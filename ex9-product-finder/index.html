@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Product Search - Jabrod</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    { "imports": { "jabrod": "https://esm.sh/jabrod@latest" } }
+    </script>
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <h1>🛒 Smart Product Search</h1>
+            <p>Find products naturally: "comfortable office chair under $300"</p>
+        </header>
+
+        <div class="setup">
+            <input type="password" id="api-key" placeholder="Jabrod API Key">
+            <button id="init-btn">Load Product Catalog</button>
+        </div>
+
+        <div id="search-area" class="hidden">
+            <div class="search-box">
+                <input type="text" id="search" placeholder="What are you looking for?">
+                <button id="search-btn">🔍</button>
+            </div>
+            <div id="results" class="results"></div>
+        </div>
+    </div>
+    <script type="module" src="product-search.js"></script>
+</body>
+
+</html>

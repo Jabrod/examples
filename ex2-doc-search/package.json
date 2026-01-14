@@ -1,0 +1,9 @@
+{
+    "name": "ex2-doc-search",
+    "version": "1.0.0",
+    "description": "Semantic Document Search - RAG in 50 lines",
+    "type": "module",
+    "dependencies": {
+        "jabrod": "latest"
+    }
+}

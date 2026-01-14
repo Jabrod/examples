@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Contract Analyzer - Jabrod</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    { "imports": { "jabrod": "https://esm.sh/jabrod@latest" } }
+    </script>
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <h1>⚖️ Contract Analyzer</h1>
+            <p>AI-powered legal document analysis</p>
+        </header>
+
+        <div class="setup">
+            <input type="password" id="api-key" placeholder="Jabrod API Key">
+            <button id="init-btn">Analyze Sample Contract</button>
+            <div id="status"></div>
+        </div>
+
+        <div id="chat" class="chat hidden">
+            <div id="messages" class="messages"></div>
+            <div class="suggestions">
+                <button data-q="What are the termination clauses?">Termination</button>
+                <button data-q="List all liability limitations">Liability</button>
+                <button data-q="What is the governing law?">Jurisdiction</button>
+                <button data-q="Summarize payment terms">Payment</button>
+            </div>
+            <div class="input-area">
+                <input type="text" id="query" placeholder="Ask about the contract...">
+                <button id="ask-btn">Ask</button>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            ⚠️ This tool is for demonstration purposes only. Not legal advice.
+        </div>
+    </div>
+    <script type="module" src="legal-agent.js"></script>
+</body>
+
+</html>

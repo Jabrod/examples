@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Search - Powered by Jabrod</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "jabrod": "https://esm.sh/jabrod@latest"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Smart Doc Search</h1>
+            <p>Semantic search for your company documents</p>
+        </header>
+
+        <!-- Setup -->
+        <div id="setup" class="card">
+            <input type="password" id="api-key" placeholder="Jabrod API Key (jb_...)">
+            <button id="init-btn">Initialize</button>
+            <div id="status"></div>
+        </div>
+
+        <!-- Search -->
+        <div id="search-section" class="hidden">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search naturally... e.g., 'vacation policy'">
+                <button id="search-btn">Search</button>
+            </div>
+
+            <div id="results" class="results"></div>
+        </div>
+
+        <!-- Code Preview -->
+        <div class="code-box">
+            <span class="badge">Just 8 lines of code</span>
+            <pre><code>const results = await jabrod.rag
+  .queryBuilder()
+  .withQuery(searchTerm)
+  .withKnowledgeBase(kbId)
+  .withTopK(5)
+  .execute();
+
+// That's it! No Elasticsearch needed.</code></pre>
+        </div>
+    </div>
+
+    <script type="module" src="search.js"></script>
+</body>
+
+</html>

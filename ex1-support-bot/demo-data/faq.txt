@@ -1,0 +1,52 @@
+# TechCorp FAQ
+
+## Refund Policy
+We offer a 30-day money-back guarantee for all products. To request a refund, email support@techcorp.com with your order number. Refunds are processed within 5-7 business days.
+
+## Shipping Information
+- Standard shipping: 5-7 business days ($4.99 or FREE for orders over $50)
+- Express shipping: 2-3 business days ($9.99)
+- Overnight shipping: Next business day ($19.99)
+- International shipping: 10-14 business days (varies by location)
+
+## Technical Support
+Our support team is available Monday-Friday, 9am-6pm EST. Contact options:
+- Email: support@techcorp.com (response within 24 hours)
+- Phone: 1-800-TECHCORP (average wait time: 5 minutes)
+- Live chat on our website (instant support during business hours)
+- Community forums: forums.techcorp.com
+
+## Account Management
+### Password Reset
+Click "Forgot Password" on the login page. You'll receive a reset link within 5 minutes.
+
+### Account Lockout
+After 5 failed login attempts, your account is locked for 30 minutes. Contact support if you need immediate access.
+
+### Email Change
+Go to Settings > Account > Email. You'll need to verify both your old and new email addresses.
+
+## Product Warranty
+- All hardware: 1-year manufacturer warranty
+- Extended warranty options: 2-year ($29) or 3-year ($49)
+- Software products: Lifetime updates for major version
+- Warranty claims: File at warranty.techcorp.com
+
+## Returns Policy
+- 30-day return window for unopened items
+- 15-day return window for opened items (15% restocking fee may apply)
+- Defective items: Free return shipping, full refund
+- Items must be in original packaging
+- Gift cards and digital downloads are non-refundable
+
+## Pricing & Discounts
+- Student discount: 15% off with valid .edu email
+- Military discount: 20% off with ID verification
+- Bulk orders (10+ items): Contact sales@techcorp.com
+- Newsletter subscribers: Early access to sales
+
+## Privacy & Security
+- We never sell your data to third parties
+- All transactions are encrypted with SSL
+- Two-factor authentication available for all accounts
+- Data deletion requests processed within 30 days

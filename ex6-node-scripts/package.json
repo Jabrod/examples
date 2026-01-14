@@ -1,0 +1,22 @@
+{
+    "name": "ex6-node-scripts",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "init": "tsx scripts/01-init.ts",
+        "kb": "tsx scripts/02-kb-crud.ts",
+        "upload": "tsx scripts/03-bulk-upload.ts",
+        "api": "tsx scripts/04-search-api.ts",
+        "chat": "tsx scripts/05-chat-cli.ts"
+    },
+    "dependencies": {
+        "jabrod": "latest",
+        "express": "^4.18.0"
+    },
+    "devDependencies": {
+        "@types/express": "^4.17.0",
+        "@types/node": "^20.0.0",
+        "tsx": "^4.0.0",
+        "typescript": "^5.0.0"
+    }
+}

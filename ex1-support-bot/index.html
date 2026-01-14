@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Support Chat - Powered by Jabrod</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "jabrod": "https://esm.sh/jabrod@latest"
+        }
+    }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <span>TechCorp Support</span>
+            </div>
+            <div class="badge">Powered by <a href="https://jabrod.com" target="_blank">Jabrod</a></div>
+        </header>
+
+        <!-- Setup Panel (shown first) -->
+        <div id="setup-panel" class="panel setup-panel">
+            <h2>🚀 Quick Setup</h2>
+            <p>Enter your Jabrod API key to enable AI support</p>
+            
+            <div class="input-group">
+                <label for="api-key">API Key</label>
+                <input type="password" id="api-key" placeholder="jb_your_api_key_here">
+                <small>Get yours at <a href="https://agent.jabrod.com/user" target="_blank">agent.jabrod.com</a></small>
+            </div>
+            
+            <button id="init-btn" class="btn btn-primary">Initialize Chatbot</button>
+            
+            <div id="init-status" class="status"></div>
+        </div>
+
+        <!-- Chat Panel (shown after setup) -->
+        <div id="chat-panel" class="panel chat-panel hidden">
+            <div class="chat-header">
+                <span class="status-dot"></span>
+                <span>AI Support Agent</span>
+                <span class="model-badge" id="model-name">gpt-4o-mini</span>
+            </div>
+            
+            <div id="messages" class="messages">
+                <div class="message bot">
+                    <div class="avatar">🤖</div>
+                    <div class="content">
+                        <p>Hello! I'm your AI support assistant. I've been trained on our FAQ and documentation. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Ask a question..." disabled>
+                <button id="send-btn" class="btn btn-send" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Code Preview -->
+        <div class="code-preview">
+            <h3>✨ The Magic Behind This</h3>
+            <pre><code>// Just 3 lines to chat with your docs!
+const response = await jabrod.rag
+  .chatBuilder()
+  .withMessage(userQuestion)
+  .withKnowledgeBase(kbId)
+  .execute();</code></pre>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

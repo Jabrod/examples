@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy - AI Tutor</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    { "imports": { "jabrod": "https://esm.sh/jabrod@latest" } }
+    </script>
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <h1>📚 Study Buddy</h1>
+            <p>Your AI tutor for Biology 101</p>
+        </header>
+
+        <div class="setup">
+            <input type="password" id="api-key" placeholder="Jabrod API Key">
+            <button id="init-btn">Load Textbook</button>
+            <div id="status"></div>
+        </div>
+
+        <div id="chat" class="chat hidden">
+            <div id="messages" class="messages">
+                <div class="message assistant">
+                    <p>👋 Hi! I'm your Study Buddy. Ask me anything about the textbook, or try:</p>
+                    <ul>
+                        <li>"Explain photosynthesis simply"</li>
+                        <li>"Quiz me on cell structure"</li>
+                        <li>"What are the key concepts?"</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="input-area">
+                <input type="text" id="query" placeholder="Ask your question...">
+                <button id="ask-btn">Ask</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="study-buddy.js"></script>
+</body>
+
+</html>
